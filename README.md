@@ -1,1 +1,2 @@
-"# simple-cipher" 
+# simple-cipher
+Простой XOR-шифратор
